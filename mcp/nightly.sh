@@ -29,6 +29,13 @@ export PATH="$HOME/.local/bin${NVM_BIN:+:$NVM_BIN}:/opt/homebrew/bin:/usr/local/
 # silently never runs. cron does not reliably set USER. Verified by bisection:
 # USER alone is sufficient, LOGNAME/SHELL/TMPDIR are not.
 export USER="${USER:-$(id -un)}"
+# There are two Claude logins on this Mac, each in its own config folder. With
+# the folder left unset, `claude` looks for a third, older login that has
+# expired ("this login reached its time limit and cannot be renewed"), and both
+# -p steps fail: digest and chart read FAILED from at least 2026-12-18 until
+# this was added. Name the personal login. Verified in an empty environment:
+# `claude -p` fails without this and answers with it.
+export CLAUDE_CONFIG_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
 command -v node >/dev/null || { echo "nightly: node not on PATH (nvm upgrade? re-point PATH above)" >&2; exit 1; }
 [ -f "$BRAIN_JSON" ] || { echo "nightly: no ledger at $BRAIN_JSON" >&2; exit 1; }
 
