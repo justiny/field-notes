@@ -141,20 +141,18 @@
   "farIdeas": [],
   "suggestions": [
     {
-      "id": "gmy2srl6f0",
-      "inferred": "2026-12-25",
-      "title": "What is allowed to leave the machine?",
+      "id": "gmy4f9a1n0",
+      "inferred": "2026-12-26",
+      "title": "If anyone can regrow the app, what is left to market?",
       "relatedTo": [
-        "x1",
-        "x4",
-        "x5",
-        "x6",
-        "n2",
-        "p-0907-2",
-        "p-0929-6",
-        "p-1113-1"
+        "p-1201-1",
+        "p-1123-1",
+        "p-1122-1",
+        "p-1124-3",
+        "p-1120-3",
+        "n1"
       ],
-      "prompt": "Four experiments make the same promise and none of them argues for it. Cadence Ear (x1) records no audio and keeps working with the network off. Hand Theremin (x4) says the camera feed never leaves the machine. Running Form Lab (x6) never uploads the video. Body Particles (x5) comes closest to a reason: for something that renders your body, on-device seemed like the only defensible default. The agent work runs on a different default that is never stated. The verifier is Claude, and the local model stays shadow-only until it earns authority (p-0907-2), so there capability decides where the work runs. Two probes touch the edge of the question without asking it: a secret reaches only the session that needs it (p-0929-6), and who sees the money is its own question, not something the role answers (p-1113-1). n2 constrains what an agent can do, but says nothing about what it can see or send. Unasked: why does a stride get a stricter default than a codebase or a journal, and what would a local-first rule for agents cost in capability?"
+      "prompt": "The oldest lesson on the map and the newest note pull against each other. p-1201-1, from launching Gijima, says a great product is no product at all without a marketing foundation. p-1123-1 says the app is disposable: two files and ten plain requests regrew one in daily use, and what is worth keeping is the data, the prompt and the order of the wants. The first assumes there is a finished thing to bring to people. The second hands people the means to grow their own. The recipe work already leans the second way: a new project starts from a recipe that shipped (p-1122-1), and a recipe has to prove it grows something before it counts (p-1124-3). p-1120-3 adds that the reader may be a model, so the audience for a recipe may not be a person at all. n1 says deciding what should exist is the part that did not get cheap, but stops before asking how anyone else finds out it exists. None of the nine notes picks this up. Unasked: when the code is the least important part, does the marketing foundation attach to the recipe, the data, or the person whose wants it records? And does a recipe need an audience, or only a first user?"
     }
   ],
   "particles": [
@@ -3321,7 +3319,7 @@
       "source": "github",
       "title": "A widget's assistant talks to the agent that wrote it",
       "affinity": "a",
-      "energy": 0.012,
+      "energy": 0.011,
       "claim": "The widget talks to its author: the assistant inside a composed widget goes to the agent that wrote it.",
       "refs": [
         "p-0821-2"
@@ -3347,7 +3345,7 @@
       "source": "github",
       "title": "A bar choice opens a page, not a chat thread",
       "affinity": null,
-      "energy": 0.015,
+      "energy": 0.014,
       "claim": "Support scenarios left the chat: a bar choice opens a fresh page, the bar's cards answer in place, and the chat-thread versions were removed.",
       "refs": [
         "p-1109-2",
@@ -3361,7 +3359,7 @@
       "source": "github",
       "title": "Move in five steps; the deletion goes last",
       "affinity": null,
-      "energy": 0.011,
+      "energy": 0.01,
       "claim": "The support move shipped as five numbered commits: extract the shared form, open the new pages, answer in place, relink the guide, and only then remove the chat-thread versions.",
       "refs": [
         "p-0827-6"
@@ -3374,7 +3372,7 @@
       "source": "github",
       "title": "It reads as a button from the lift, not the arrow",
       "affinity": null,
-      "energy": 0.007,
+      "energy": 0.006,
       "claim": "New shipment got an arrow, a lift and a gold hover edge to read as a button. The arrow came back off the same day; the lift and the edge were enough.",
       "refs": [
         "p-0924-4"
@@ -3387,7 +3385,7 @@
       "source": "github",
       "title": "Review comments live on the prototype, behind one switch",
       "affinity": null,
-      "energy": 0.013,
+      "energy": 0.012,
       "claim": "Reviewer comments sit on the prototype itself behind a Feedback switch. Pinned ones keep a standing dot, and one switch shows or hides all of them."
     },
     {
@@ -3397,7 +3395,7 @@
       "source": "github",
       "title": "What the card shows, the connector says too",
       "affinity": null,
-      "energy": 0.011,
+      "energy": 0.01,
       "claim": "Tubefeed is a local YouTube front page with a digest and a Claude connector. Video length landed on the cards and in the connector in the same commit.",
       "refs": [
         "p-0926-4"
@@ -3410,7 +3408,7 @@
       "source": "github",
       "title": "Admin doesn't mean you see what people cost",
       "affinity": null,
-      "energy": 0.014,
+      "energy": 0.013,
       "claim": "Two admins keep the admin role and lose sight of people's costs. Who sees the money is its own question, not something the role answers."
     },
     {
@@ -3420,7 +3418,7 @@
       "source": "github",
       "title": "A number hidden on purpose gets written down",
       "affinity": null,
-      "energy": 0.01,
+      "energy": 0.009,
       "claim": "Hiding amounts on the Pay panel and monthly fees shipped with a lore note saying so. An undocumented blank reads as a bug to the next person, or the next agent.",
       "refs": [
         "p-0824-5"
@@ -3433,7 +3431,7 @@
       "source": "github",
       "title": "A correctable fact reads as text until touched",
       "affinity": null,
-      "energy": 0.021,
+      "energy": 0.019,
       "claim": "Correctable facts read as plain text until you touch them; the edit affordance shows up only when you reach for it.",
       "refs": [
         "p-0924-4"
@@ -3446,7 +3444,7 @@
       "source": "github",
       "title": "Chat went back to the widget's footer; the toolbar lost it",
       "affinity": null,
-      "energy": 0.021,
+      "energy": 0.019,
       "claim": "Chat lives in the widget's footer again, with Ask about this in the header. No chat icon in the toolbar.",
       "refs": [
         "p-1109-1",
@@ -3460,7 +3458,7 @@
       "source": "github",
       "title": "The word \"widget\" stays out of the UI",
       "affinity": null,
-      "energy": 0.013,
+      "energy": 0.012,
       "claim": "\"Widget\" is our word for it, not the user's. It no longer appears anywhere in the UI.",
       "refs": [
         "p-1010-2",
@@ -3474,7 +3472,7 @@
       "source": "github",
       "title": "Two cards could host the guide; the page gets one moment",
       "affinity": null,
-      "energy": 0.013,
+      "energy": 0.012,
       "claim": "\"You could also\" lives on the Ridgeline card too, but it is still one guide moment for both cards, not one each.",
       "refs": [
         "p-0824-3"
@@ -3487,7 +3485,7 @@
       "source": "github",
       "title": "Regenerate the lockfile wrong and the override is gone",
       "affinity": null,
-      "energy": 0.023,
+      "energy": 0.021,
       "claim": "A security bump is two changes: the version, and the lockfile it regenerates. Regenerate with the wrong pnpm and the override pinning a transitive dependency quietly drops out, so the upgrade undoes the last fix."
     },
     {
@@ -3497,7 +3495,7 @@
       "source": "github",
       "title": "A spinner hides the wait; fewer reads shorten it",
       "affinity": null,
-      "energy": 0.014,
+      "energy": 0.013,
       "claim": "Every signed-in page got a loading state, and the capacity page also reads less. The loading state makes the wait honest; only cutting the calls makes it shorter. Ship both, not one as a stand-in for the other.",
       "refs": [
         "p-0815-4",
@@ -3511,7 +3509,7 @@
       "source": "github",
       "title": "A shipment ask lands on the support page that already exists",
       "affinity": null,
-      "energy": 0.025,
+      "energy": 0.023,
       "claim": "Bar entries stay in the bar; a question about a shipment goes to the established support page rather than spawning a new chat surface.",
       "refs": [
         "p-1110-1",
@@ -3525,7 +3523,7 @@
       "source": "github",
       "title": "Asking twice reopens the tab; it never opens a second",
       "affinity": null,
-      "energy": 0.02,
+      "energy": 0.018,
       "claim": "A footer ask gets a page of its own, with the chat above the widget it's about, and a repeat of the same ask reopens that tab instead of duplicating it.",
       "refs": [
         "p-1110-1"
@@ -3538,7 +3536,7 @@
       "source": "github",
       "title": "Finished to-dos become a log other pages read",
       "affinity": null,
-      "energy": 0.025,
+      "energy": 0.023,
       "claim": "To-do turned into lists you work through; completed tasks are logged and shared with Home and Shipping, so done work feeds other surfaces instead of disappearing.",
       "refs": [
         "p-0822-1"
@@ -3551,7 +3549,7 @@
       "source": "github",
       "title": "A customs hold is a bill with two exits, not a status",
       "affinity": null,
-      "energy": 0.025,
+      "energy": 0.023,
       "claim": "The Toronto customs hold was reframed as an unpaid fee with two ways forward, so the support page names what unblocks it rather than just reporting it's stuck.",
       "refs": [
         "p-0904-3"
@@ -3564,7 +3562,7 @@
       "source": "github",
       "title": "A winning direction folds into tokens; its stylesheet goes",
       "affinity": null,
-      "energy": 0.015,
+      "energy": 0.014,
       "claim": "Direction 2's type, corners and surfaces were folded into the tokens and chrome, and direction2.css was deleted rather than kept as a parallel layer.",
       "refs": [
         "p-0827-6"
@@ -3577,7 +3575,7 @@
       "source": "github",
       "title": "Unconnected sources read as an invitation, not a gap",
       "affinity": null,
-      "energy": 0.015,
+      "energy": 0.014,
       "claim": "The profile's connected sources became an invitation band: what isn't hooked up yet is offered, not flagged as missing.",
       "refs": [
         "p-0901-5"
@@ -3590,7 +3588,7 @@
       "source": "github",
       "title": "An address isn't live until mail arrives at it",
       "affinity": null,
-      "energy": 0.017,
+      "energy": 0.016,
       "claim": "The map shipped with hello@justiny.co and got rolled back to the address that actually receives mail. A planned address is a placeholder, not a contact.",
       "refs": [
         "p-0923-4"
@@ -3603,7 +3601,7 @@
       "source": "github",
       "title": "A crawler's name is a claim; sort by purpose, flag the rest",
       "affinity": null,
-      "energy": 0.029,
+      "energy": 0.027,
       "claim": "Self-hosted analytics sorts crawlers by what they're for, and anything claiming a name it can't verify gets flagged rather than trusted."
     },
     {
@@ -3613,7 +3611,7 @@
       "source": "github",
       "title": "An essay can show what it costs an agent to read",
       "affinity": "a",
-      "energy": 0.029,
+      "energy": 0.027,
       "claim": "Essays now carry a token reading meter: the reader may be a model, and its cost is tokens, not minutes.",
       "refs": [
         "p-0915-2"
@@ -3626,7 +3624,7 @@
       "source": "github",
       "title": "A footnote previews where you read it; the jump is optional",
       "affinity": null,
-      "energy": 0.017,
+      "energy": 0.016,
       "claim": "Footnotes preview in place on hover, focus or tap, so reading one doesn't cost you your spot.",
       "refs": [
         "p-0904-4"
@@ -3639,7 +3637,7 @@
       "source": "github",
       "title": "Every prototype generation gets one front door",
       "affinity": null,
-      "energy": 0.017,
+      "energy": 0.016,
       "claim": "The current prototype, the Phase 1 prototype and every exploration now hang off one demos home instead of scattered links.",
       "refs": [
         "p-1019-1"
@@ -3652,7 +3650,7 @@
       "source": "github",
       "title": "One shipment timeline markup; pages differ only in data",
       "affinity": null,
-      "energy": 0.017,
+      "energy": 0.016,
       "claim": "Rebuilding the customs hold page meant pulling the shipment rail and timeline into common markup, so every shipment page tells its story with the same structure.",
       "refs": [
         "p-1118-4"
@@ -3665,7 +3663,7 @@
       "source": "github",
       "title": "A new project starts from a recipe that already shipped",
       "affinity": null,
-      "energy": 0.021,
+      "energy": 0.019,
       "claim": "Rootstock didn't start blank; it started from the tubefeed recipe. Reuse the shape that already worked, which sits in tension with rebuilding from empty.",
       "refs": [
         "p-1013-1"
@@ -3678,7 +3676,7 @@
       "source": "github",
       "title": "A regrow is graded from a clean build or it grades leftovers",
       "affinity": "q",
-      "energy": 0.037,
+      "energy": 0.034,
       "claim": "Test builds got isolated before the regrow runs were graded; a regrow that inherits the last build's state is grading leftovers, not the recipe.",
       "refs": [
         "p-1122-1",
@@ -3693,7 +3691,7 @@
       "source": "github",
       "title": "Regrow one at a time and all at once; grade both",
       "affinity": "q",
-      "energy": 0.037,
+      "energy": 0.034,
       "claim": "Rootstock regrows got two modes, one-at-a-time and all-at-once, each graded on a clean run (one-at-a-time scored 12.5 of 13). The build order is a variable to measure, not a default to assume.",
       "refs": [
         "p-0815-2",
@@ -3707,7 +3705,7 @@
       "source": "github",
       "title": "The admin page is the inbox; emailing it was a second one",
       "affinity": null,
-      "energy": 0.023,
+      "energy": 0.021,
       "claim": "Coming-soon messages were emailed out, then reverted the same day; they stay on the admin's Messages page. Two places to read the same message is one too many.",
       "refs": [
         "p-0902-2",
@@ -3721,7 +3719,7 @@
       "source": "github",
       "title": "One SITE_URL, read by the build and the Worker alike",
       "affinity": null,
-      "energy": 0.023,
+      "energy": 0.021,
       "claim": "SITE_URL became a public var in wrangler.jsonc that the build reads too, so the build and the running Worker can't disagree about where the site lives.",
       "refs": [
         "p-0920-6",
@@ -3735,7 +3733,7 @@
       "source": "github",
       "title": "An expired token is a refresh and a retry, not an error",
       "affinity": null,
-      "energy": 0.025,
+      "energy": 0.023,
       "claim": "When a Trading API call fails on an expired token, refresh and retry it quietly. Only a token that stays dead after refresh gets to bother the human.",
       "refs": [
         "p-0814-5",
@@ -3749,7 +3747,7 @@
       "source": "github",
       "title": "Two writers disagree: keep both, never let the last save win",
       "affinity": null,
-      "energy": 0.04,
+      "energy": 0.037,
       "claim": "When a note changes outside Jot, reload it. If both sides changed, write a conflict copy rather than overwrite. Silent last-write-wins is data loss with good manners.",
       "refs": [
         "p-0814-3"
@@ -3762,7 +3760,7 @@
       "source": "github",
       "title": "A recipe ships with its first test run, or it's a wish",
       "affinity": null,
-      "energy": 0.025,
+      "energy": 0.023,
       "claim": "The ebay-desk recipe landed in rootstock together with its first test run. A recipe other projects start from has to prove it grows something before it counts.",
       "refs": [
         "p-1122-1",
@@ -3776,7 +3774,7 @@
       "source": "github",
       "title": "A scheduled job signs in as the person, not with a key",
       "affinity": null,
-      "energy": 0.329,
+      "energy": 0.303,
       "claim": "The nightly and the weekly thoughts job both kept failing until they signed in with the personal Claude login. A job that runs for one person should carry that person's login.",
       "refs": [
         "p-1103-1"
@@ -3789,7 +3787,7 @@
       "source": "github",
       "title": "A dry run or a failed run doesn't spend the day's turn",
       "affinity": null,
-      "energy": 0.329,
+      "energy": 0.303,
       "claim": "The weekly job's once-a-day guard should count only a run that actually published. A dry run or a failure leaves the day open.",
       "refs": [
         "p-1103-2"
@@ -3802,7 +3800,7 @@
       "source": "github",
       "title": "A job posting is its ID; the link is just one way in",
       "affinity": null,
-      "energy": 0.264,
+      "energy": 0.243,
       "claim": "A company-site link and an Ashby posting are the same job when the posting ID matches. Match on the ID, never on the URL.",
       "refs": [
         "p-0815-5",
@@ -3816,7 +3814,7 @@
       "source": "github",
       "title": "A test of the rule can't lean on the repo's own agreement",
       "affinity": null,
-      "energy": 0.329,
+      "energy": 0.303,
       "claim": "The manual-check test has to stand on its own fixture. If it reads the repo's own agreement, editing the agreement quietly changes what the test proves.",
       "refs": [
         "p-0829-3"
@@ -3829,7 +3827,7 @@
       "source": "github",
       "title": "The feed delivers thoughts; the page decides where they go",
       "affinity": null,
-      "energy": 0.264,
+      "energy": 0.243,
       "claim": "The Notes page takes new thoughts from a weekly feed and places them itself. The feed carries content, never layout."
     },
     {
@@ -3839,7 +3837,7 @@
       "source": "github",
       "title": "Keyboard reach is a requirement, not a concern",
       "affinity": null,
-      "energy": 0.264,
+      "energy": 0.243,
       "claim": "The plan card's keyboard check was filed as a concern. It is an accessibility requirement, and the contract should say so."
     }
   ],
@@ -3913,7 +3911,7 @@
     }
   },
   "lastRun": {
-    "at": "2026-12-25T03:43:27-06:00",
+    "at": "2026-12-26T06:55:06-06:00",
     "decay": {
       "cooled": 263,
       "expired": 0
