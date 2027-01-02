@@ -28,7 +28,7 @@
       "title": "Writing code is no longer optimal",
       "date": "2025-08",
       "stamp": "AUG 25",
-      "ageMonths": 16,
+      "ageMonths": 17,
       "teaser": "Writing code is no longer the most optimal way to build software. The mental model had to change before the workflow could.",
       "meta": "AUG 25 · AGENTIC · FIELD NOTE",
       "body": "The realization was not that the models got good. It was that writing code had stopped being the unit of work.\n\nFor most of my career the bottleneck was translation: I knew what should exist, and the job was rendering that intent into syntax a machine would accept. That translation step is the part that got cheap. What did not get cheap is deciding what should exist in the first place, and recognising when the thing you got back is subtly wrong.\n\nThe trap is adopting the tools without moving the model. If you keep treating code as the deliverable, you measure the wrong thing — how fast the lines appear — and you conclude it is roughly a wash, because for that metric it nearly is. The gain only shows up once you move up a level and start spending your attention on specification, constraint and verification instead.\n\nI do not think this makes engineering easier. It moves the difficulty to the part that was always harder and was previously hidden by the sheer labour of typing. Plenty of people were never especially good at that part. They are about to find out."
@@ -40,7 +40,7 @@
       "title": "AI is not an adversary",
       "date": "2026-08",
       "stamp": "AUG 26",
-      "ageMonths": 4,
+      "ageMonths": 5,
       "teaser": "The pivotal role stays human. The machine works alongside it, not against it.",
       "meta": "AUG 26 · AGENTIC · FIELD NOTE",
       "body": "The adversarial framing is comfortable because it is a contest, and a contest has a scoreboard. Will it replace me. Can I catch it lying. Both questions feel rigorous and neither one produces a better system.\n\nThey also lead you to build the wrong guardrails. If you think of the model as an opponent, you write checks that inspect its output after the fact — reviewing, grading, catching. That is the most expensive place to intervene and the least reliable, because you are grading prose that was optimised to read well.\n\nThe alternative is to constrain the space it can act in at all. This site is the example I keep pointing at. The agent can propose a particle and nothing else; only I can grant one mass. That rule lives in the server, not in a prompt, so it is not a request the model can talk its way around. There is no adversary in that design. There is a division of labour, and the pivotal judgment stays on my side of it.\n\nI did a philosophy degree before any of this, which was four years of learning to distrust a claim that merely sounds right. It turns out to be the single most transferable skill I have."
@@ -52,7 +52,7 @@
       "title": "Cadence Ear",
       "date": "2026-08",
       "stamp": "AUG 26",
-      "ageMonths": 4,
+      "ageMonths": 5,
       "teaser": "Counts your running cadence by ear, in the browser. Onset detection and autocorrelation on the microphone — no audio is recorded or uploaded.",
       "url": "https://real-time-lab.justin-93c.workers.dev/experiments/cadence-ear/",
       "meta": "AUG 26 · EXPERIMENTATION · REAL-TIME LAB",
@@ -65,7 +65,7 @@
       "title": "Reaction–Diffusion",
       "date": "2026-08",
       "stamp": "AUG 26",
-      "ageMonths": 4,
+      "ageMonths": 5,
       "teaser": "Gray-Scott reaction-diffusion running as WebGPU compute shaders. Two numbers decide whether you get coral, dividing cells, or nothing at all.",
       "url": "https://real-time-lab.justin-93c.workers.dev/experiments/reaction-diffusion/",
       "meta": "AUG 26 · EXPERIMENTATION · REAL-TIME LAB",
@@ -78,7 +78,7 @@
       "title": "Physarum",
       "date": "2026-08",
       "stamp": "AUG 26",
-      "ageMonths": 4,
+      "ageMonths": 5,
       "teaser": "Half a million agents self-organising into transport networks, simulated on the GPU with WebGPU compute shaders.",
       "url": "https://real-time-lab.justin-93c.workers.dev/experiments/physarum/",
       "meta": "AUG 26 · EXPERIMENTATION · REAL-TIME LAB",
@@ -91,7 +91,7 @@
       "title": "Hand Theremin",
       "date": "2026-08",
       "stamp": "AUG 26",
-      "ageMonths": 4,
+      "ageMonths": 5,
       "teaser": "Play a synthesiser with your hands. Vision and audio both run in the browser.",
       "url": "https://real-time-lab.justin-93c.workers.dev/experiments/hand-theremin/",
       "meta": "AUG 26 · EXPERIMENTATION · REAL-TIME LAB",
@@ -104,7 +104,7 @@
       "title": "Body Particles",
       "date": "2026-08",
       "stamp": "AUG 26",
-      "ageMonths": 4,
+      "ageMonths": 5,
       "teaser": "Dissolve yourself into a particle swarm. Pose tracking runs entirely in the browser.",
       "url": "https://real-time-lab.justin-93c.workers.dev/experiments/body-particles/",
       "meta": "AUG 26 · EXPERIMENTATION · REAL-TIME LAB",
@@ -117,7 +117,7 @@
       "title": "Running Form Lab",
       "date": "2026-08",
       "stamp": "AUG 26",
-      "ageMonths": 4,
+      "ageMonths": 5,
       "teaser": "A no-backend browser proof of concept for local running-form analysis.",
       "url": "https://real-time-lab.justin-93c.workers.dev/experiments/running-form/",
       "meta": "AUG 26 · EXPERIMENTATION · REAL-TIME LAB",
@@ -130,7 +130,7 @@
       "title": "The app is disposable; the data and the prompt are not",
       "date": "2026-11",
       "stamp": "NOV 26",
-      "ageMonths": 1,
+      "ageMonths": 2,
       "teaser": "Two files and ten plain requests regrew an app I use daily. The code was the least important part.",
       "promotedFrom": "claude",
       "sourceDate": "2026-11-23",
@@ -141,34 +141,33 @@
   "farIdeas": [],
   "suggestions": [
     {
-      "id": "gmycmwvkm0",
-      "inferred": "2026-12-31",
-      "title": "When I stop correcting Say, is it better or am I not looking?",
+      "id": "gmyeig65t0",
+      "inferred": "2027-01-02",
+      "title": "Who else on the call agreed to this?",
       "relatedTo": [
-        "p-1231-1",
-        "p-1228-1",
-        "p-1231-4",
-        "p-1231-3",
+        "p-0101-3",
+        "p-0101-4",
+        "p-1229-2",
+        "p-1228-4",
+        "p-1113-1",
         "x1",
-        "p-0814-1",
-        "p-0818-1",
-        "p-1230-2"
+        "x5"
       ],
-      "prompt": "Say now learns from the names you fix after pasting (p-1231-1), and every corrected dictation is kept for training (p-1228-1). Both depend on you noticing the mistake. A wrong word you read past teaches it nothing, and looks exactly like a word it got right. Recordings marked Leave Out are gone from training for good (p-1231-4), so what remains is the speech you were happy with and the errors you happened to catch. The better Say gets, the less closely you will read what it pastes, and cleaning up while you talk makes longer dictations easy to send unread (p-1231-3). So fewer corrections could mean fewer mistakes or less checking, and the count is the same either way. The Cadence Ear note already names the condition: you could catch that instrument lying because you knew your own cadence, and most people could not (x1). An older particle found that the usual failure was never an error but a silent success (p-0814-1). The cost goes up once dictation briefs agents directly (p-1230-2), because a missed word becomes an instruction. Unasked: what would tell you Say improved, if not the number of fixes? A small test, in the spirit of proving the instrument sees 'same' first (p-0818-1): each week, pull twenty dictations you never touched, replay the audio against the text, and count the errors you missed. If that number holds steady while corrections fall, Say is getting better. If it climbs, you are just reading less."
+      "prompt": "During a call, pressing \"What should I ask?\" sends the text so far to Claude, and nothing goes without a press (p-0101-3). That is a clear rule, but the press is yours. Part of that text was said by other people, and they never pressed anything. The same gap runs through the neighbors. The suggested questions are kept out of the note because notes get shared (p-0101-4), which means the other people may never learn they were made. To-dos from a call can go straight to agents (p-1229-2), so something a client said in passing can become an instruction to a machine. The experiments never had this problem. Cadence Ear keeps no audio (x1) and Body Particles sends nothing anywhere (x5), and in both the person being measured is normally the person who chose to open the page. A call is the first instrument on this map that always picks up somebody else. The closest existing rule is that being an admin does not settle who sees what people cost (p-1113-1): access is its own question. Consent looks like the same kind of question, and no note or particle asks it. Unasked: what do the other people on a call get to know, and what do they get to refuse? A small test: after your next call, write the two sentences you would send the other person describing what was kept, what went to Claude, and what was handed to an agent. If you would hesitate to send them, the hesitation points at the rule that is missing."
     },
     {
-      "id": "gmycmwvkm1",
-      "inferred": "2026-12-31",
-      "title": "If visitors pick the look, how do they know it's my site?",
+      "id": "gmyeig65t1",
+      "inferred": "2027-01-02",
+      "title": "Which promises are worth more because no agent can keep them?",
       "relatedTo": [
-        "p-1230-4",
-        "p-1231-2",
-        "p-1230-5",
-        "p-1123-1",
-        "p-1118-5",
+        "p-0101-6",
+        "n1",
+        "p-1229-2",
+        "p-0926-1",
+        "p-0812-3",
         "p-1201-1"
       ],
-      "prompt": "Visitors can type a look for the site and get it (p-1230-4). As of today they can paste a link and have it dress like somebody else's site, with the colors corrected to match the picture (p-1231-2). The checks on the map are about whether the page stays readable and whether the color is true. None asks whether the page is still recognizably yours. Two nearby ideas make the question sharper. The app turned out to be disposable while the data and the prompt were not (p-1123-1), and the Lab lost 800 words without losing a result (p-1230-5). Code, wording and now appearance have each been shown to be replaceable, and nothing says what the part that isn't replaceable is. Elsewhere you treat a look as a decision worth settling: a winning direction gets folded into the tokens and its rivals deleted (p-1118-5). And a product needs a marketing foundation (p-1201-1), which usually starts with being recognized. Unasked: which parts of the site should no visitor be able to change, because they are what makes it yours? It might be the map, the way a sentence is written, or the habit of showing the working. A small test: restyle one page three ways, hide the name, mix it with pages from other portfolios, and ask a few people who know your work to pick yours. Then ask what gave it away. Whatever they name is the part to keep out of the settings."
+      "prompt": "Every new subscriber to Ziggy's channel earns the cat one real pet the next day, and the page shows how many are owed (p-0101-6). Nearly everything around it on the map moves work the other way. A meeting's to-dos go to agents (p-1229-2), a failed merge reaches you only after a retry and a fix agent (p-0926-1), and writing code stopped being the unit of work (n1). In each of those, a person doing it by hand is the cost to remove. With Ziggy, a person doing it by hand is the whole offer. Automate the pet and there is nothing left to subscribe to. An early particle noticed that manual work persists in software (p-0812-3), but it reads as a leftover. This suggests some of it is the product. It also touches the claim that a product needs a marketing foundation (p-1201-1), because a promise somebody visibly has to keep is a reason to believe the page. The catch is that it does not scale: one pet each is charming at five subscribers and a chore at five hundred, and the counter will show it either way. Unasked: as agents take over the rest, which acts should you keep doing by hand because the hand is what people value, and how many of those can you afford to owe? A small test: list what you did for clients and readers last month, and mark each item they would feel cheated to learn an agent had done. Those are the promises to keep small and keep yourself."
     }
   ],
   "particles": [
@@ -3361,7 +3360,7 @@
       "source": "github",
       "title": "A bar choice opens a page, not a chat thread",
       "affinity": null,
-      "energy": 0.008,
+      "energy": 0.007,
       "claim": "Support scenarios left the chat: a bar choice opens a fresh page, the bar's cards answer in place, and the chat-thread versions were removed.",
       "refs": [
         "p-1109-2",
@@ -3424,7 +3423,7 @@
       "source": "github",
       "title": "Admin doesn't mean you see what people cost",
       "affinity": null,
-      "energy": 0.007,
+      "energy": 0.006,
       "claim": "Two admins keep the admin role and lose sight of people's costs. Who sees the money is its own question, not something the role answers."
     },
     {
@@ -3447,7 +3446,7 @@
       "source": "github",
       "title": "A correctable fact reads as text until touched",
       "affinity": null,
-      "energy": 0.012,
+      "energy": 0.011,
       "claim": "Correctable facts read as plain text until you touch them; the edit affordance shows up only when you reach for it.",
       "refs": [
         "p-0924-4"
@@ -3460,7 +3459,7 @@
       "source": "github",
       "title": "Chat went back to the widget's footer; the toolbar lost it",
       "affinity": null,
-      "energy": 0.012,
+      "energy": 0.011,
       "claim": "Chat lives in the widget's footer again, with Ask about this in the header. No chat icon in the toolbar.",
       "refs": [
         "p-1109-1",
@@ -3501,7 +3500,7 @@
       "source": "github",
       "title": "Regenerate the lockfile wrong and the override is gone",
       "affinity": null,
-      "energy": 0.013,
+      "energy": 0.012,
       "claim": "A security bump is two changes: the version, and the lockfile it regenerates. Regenerate with the wrong pnpm and the override pinning a transitive dependency quietly drops out, so the upgrade undoes the last fix."
     },
     {
@@ -3511,7 +3510,7 @@
       "source": "github",
       "title": "A spinner hides the wait; fewer reads shorten it",
       "affinity": null,
-      "energy": 0.007,
+      "energy": 0.006,
       "claim": "Every signed-in page got a loading state, and the capacity page also reads less. The loading state makes the wait honest; only cutting the calls makes it shorter. Ship both, not one as a stand-in for the other.",
       "refs": [
         "p-0815-4",
@@ -3525,7 +3524,7 @@
       "source": "github",
       "title": "A shipment ask lands on the support page that already exists",
       "affinity": null,
-      "energy": 0.014,
+      "energy": 0.013,
       "claim": "Bar entries stay in the bar; a question about a shipment goes to the established support page rather than spawning a new chat surface.",
       "refs": [
         "p-1110-1",
@@ -3539,7 +3538,7 @@
       "source": "github",
       "title": "Asking twice reopens the tab; it never opens a second",
       "affinity": null,
-      "energy": 0.012,
+      "energy": 0.011,
       "claim": "A footer ask gets a page of its own, with the chat above the widget it's about, and a repeat of the same ask reopens that tab instead of duplicating it.",
       "refs": [
         "p-1110-1"
@@ -3552,7 +3551,7 @@
       "source": "github",
       "title": "Finished to-dos become a log other pages read",
       "affinity": null,
-      "energy": 0.014,
+      "energy": 0.013,
       "claim": "To-do turned into lists you work through; completed tasks are logged and shared with Home and Shipping, so done work feeds other surfaces instead of disappearing.",
       "refs": [
         "p-0822-1"
@@ -3565,7 +3564,7 @@
       "source": "github",
       "title": "A customs hold is a bill with two exits, not a status",
       "affinity": null,
-      "energy": 0.014,
+      "energy": 0.013,
       "claim": "The Toronto customs hold was reframed as an unpaid fee with two ways forward, so the support page names what unblocks it rather than just reporting it's stuck.",
       "refs": [
         "p-0904-3"
@@ -3578,7 +3577,7 @@
       "source": "github",
       "title": "A winning direction folds into tokens; its stylesheet goes",
       "affinity": null,
-      "energy": 0.008,
+      "energy": 0.007,
       "claim": "Direction 2's type, corners and surfaces were folded into the tokens and chrome, and direction2.css was deleted rather than kept as a parallel layer.",
       "refs": [
         "p-0827-6"
@@ -3591,7 +3590,7 @@
       "source": "github",
       "title": "Unconnected sources read as an invitation, not a gap",
       "affinity": null,
-      "energy": 0.008,
+      "energy": 0.007,
       "claim": "The profile's connected sources became an invitation band: what isn't hooked up yet is offered, not flagged as missing.",
       "refs": [
         "p-0901-5"
@@ -3604,7 +3603,7 @@
       "source": "github",
       "title": "An address isn't live until mail arrives at it",
       "affinity": null,
-      "energy": 0.01,
+      "energy": 0.009,
       "claim": "The map shipped with hello@justiny.co and got rolled back to the address that actually receives mail. A planned address is a placeholder, not a contact.",
       "refs": [
         "p-0923-4"
@@ -3617,7 +3616,7 @@
       "source": "github",
       "title": "A crawler's name is a claim; sort by purpose, flag the rest",
       "affinity": null,
-      "energy": 0.016,
+      "energy": 0.015,
       "claim": "Self-hosted analytics sorts crawlers by what they're for, and anything claiming a name it can't verify gets flagged rather than trusted."
     },
     {
@@ -3627,7 +3626,7 @@
       "source": "github",
       "title": "An essay can show what it costs an agent to read",
       "affinity": "a",
-      "energy": 0.016,
+      "energy": 0.015,
       "claim": "Essays now carry a token reading meter: the reader may be a model, and its cost is tokens, not minutes.",
       "refs": [
         "p-0915-2"
@@ -3640,7 +3639,7 @@
       "source": "github",
       "title": "A footnote previews where you read it; the jump is optional",
       "affinity": null,
-      "energy": 0.01,
+      "energy": 0.009,
       "claim": "Footnotes preview in place on hover, focus or tap, so reading one doesn't cost you your spot.",
       "refs": [
         "p-0904-4"
@@ -3653,7 +3652,7 @@
       "source": "github",
       "title": "Every prototype generation gets one front door",
       "affinity": null,
-      "energy": 0.01,
+      "energy": 0.009,
       "claim": "The current prototype, the Phase 1 prototype and every exploration now hang off one demos home instead of scattered links.",
       "refs": [
         "p-1019-1"
@@ -3666,7 +3665,7 @@
       "source": "github",
       "title": "One shipment timeline markup; pages differ only in data",
       "affinity": null,
-      "energy": 0.01,
+      "energy": 0.009,
       "claim": "Rebuilding the customs hold page meant pulling the shipment rail and timeline into common markup, so every shipment page tells its story with the same structure.",
       "refs": [
         "p-1118-4"
@@ -3679,7 +3678,7 @@
       "source": "github",
       "title": "A new project starts from a recipe that already shipped",
       "affinity": null,
-      "energy": 0.012,
+      "energy": 0.011,
       "claim": "Rootstock didn't start blank; it started from the tubefeed recipe. Reuse the shape that already worked, which sits in tension with rebuilding from empty.",
       "refs": [
         "p-1013-1"
@@ -3692,7 +3691,7 @@
       "source": "github",
       "title": "A regrow is graded from a clean build or it grades leftovers",
       "affinity": "q",
-      "energy": 0.021,
+      "energy": 0.019,
       "claim": "Test builds got isolated before the regrow runs were graded; a regrow that inherits the last build's state is grading leftovers, not the recipe.",
       "refs": [
         "p-1122-1",
@@ -3707,7 +3706,7 @@
       "source": "github",
       "title": "Regrow one at a time and all at once; grade both",
       "affinity": "q",
-      "energy": 0.021,
+      "energy": 0.019,
       "claim": "Rootstock regrows got two modes, one-at-a-time and all-at-once, each graded on a clean run (one-at-a-time scored 12.5 of 13). The build order is a variable to measure, not a default to assume.",
       "refs": [
         "p-0815-2",
@@ -3721,7 +3720,7 @@
       "source": "github",
       "title": "The admin page is the inbox; emailing it was a second one",
       "affinity": null,
-      "energy": 0.013,
+      "energy": 0.012,
       "claim": "Coming-soon messages were emailed out, then reverted the same day; they stay on the admin's Messages page. Two places to read the same message is one too many.",
       "refs": [
         "p-0902-2",
@@ -3735,7 +3734,7 @@
       "source": "github",
       "title": "One SITE_URL, read by the build and the Worker alike",
       "affinity": null,
-      "energy": 0.013,
+      "energy": 0.012,
       "claim": "SITE_URL became a public var in wrangler.jsonc that the build reads too, so the build and the running Worker can't disagree about where the site lives.",
       "refs": [
         "p-0920-6",
@@ -3749,7 +3748,7 @@
       "source": "github",
       "title": "An expired token is a refresh and a retry, not an error",
       "affinity": null,
-      "energy": 0.014,
+      "energy": 0.013,
       "claim": "When a Trading API call fails on an expired token, refresh and retry it quietly. Only a token that stays dead after refresh gets to bother the human.",
       "refs": [
         "p-0814-5",
@@ -3763,7 +3762,7 @@
       "source": "github",
       "title": "Two writers disagree: keep both, never let the last save win",
       "affinity": null,
-      "energy": 0.023,
+      "energy": 0.021,
       "claim": "When a note changes outside Jot, reload it. If both sides changed, write a conflict copy rather than overwrite. Silent last-write-wins is data loss with good manners.",
       "refs": [
         "p-0814-3"
@@ -3776,7 +3775,7 @@
       "source": "github",
       "title": "A recipe ships with its first test run, or it's a wish",
       "affinity": null,
-      "energy": 0.014,
+      "energy": 0.013,
       "claim": "The ebay-desk recipe landed in rootstock together with its first test run. A recipe other projects start from has to prove it grows something before it counts.",
       "refs": [
         "p-1122-1",
@@ -3790,7 +3789,7 @@
       "source": "github",
       "title": "A scheduled job signs in as the person, not with a key",
       "affinity": null,
-      "energy": 0.184,
+      "energy": 0.169,
       "claim": "The nightly and the weekly thoughts job both kept failing until they signed in with the personal Claude login. A job that runs for one person should carry that person's login.",
       "refs": [
         "p-1103-1"
@@ -3803,7 +3802,7 @@
       "source": "github",
       "title": "A dry run or a failed run doesn't spend the day's turn",
       "affinity": null,
-      "energy": 0.184,
+      "energy": 0.169,
       "claim": "The weekly job's once-a-day guard should count only a run that actually published. A dry run or a failure leaves the day open.",
       "refs": [
         "p-1103-2"
@@ -3816,7 +3815,7 @@
       "source": "github",
       "title": "A job posting is its ID; the link is just one way in",
       "affinity": null,
-      "energy": 0.148,
+      "energy": 0.136,
       "claim": "A company-site link and an Ashby posting are the same job when the posting ID matches. Match on the ID, never on the URL.",
       "refs": [
         "p-0815-5",
@@ -3830,7 +3829,7 @@
       "source": "github",
       "title": "A test of the rule can't lean on the repo's own agreement",
       "affinity": null,
-      "energy": 0.184,
+      "energy": 0.169,
       "claim": "The manual-check test has to stand on its own fixture. If it reads the repo's own agreement, editing the agreement quietly changes what the test proves.",
       "refs": [
         "p-0829-3"
@@ -3843,7 +3842,7 @@
       "source": "github",
       "title": "The feed delivers thoughts; the page decides where they go",
       "affinity": null,
-      "energy": 0.148,
+      "energy": 0.136,
       "claim": "The Notes page takes new thoughts from a weekly feed and places them itself. The feed carries content, never layout."
     },
     {
@@ -3853,7 +3852,7 @@
       "source": "github",
       "title": "Keyboard reach is a requirement, not a concern",
       "affinity": null,
-      "energy": 0.148,
+      "energy": 0.136,
       "claim": "The plan card's keyboard check was filed as a concern. It is an accessibility requirement, and the contract should say so."
     },
     {
@@ -3863,7 +3862,7 @@
       "source": "github",
       "title": "A corrected dictation is training data, not just a fix",
       "affinity": "q",
-      "energy": 0.467,
+      "energy": 0.43,
       "claim": "Fixing the last dictation does three jobs: it corrects the text, learns the words it got wrong, and keeps the pair for training. A correction you throw away is one you'll make again.",
       "refs": [
         "p-0818-2"
@@ -3876,7 +3875,7 @@
       "source": "github",
       "title": "Ramble into the mic; the Spark writes the prompt",
       "affinity": "a",
-      "energy": 0.467,
+      "energy": 0.43,
       "claim": "Tap control while talking and the Spark turns what you said into a clear prompt. Thinking out loud and briefing an agent are different kinds of talking, and only one of them needs to be tidy.",
       "refs": [
         "p-0915-3"
@@ -3889,7 +3888,7 @@
       "source": "github",
       "title": "Dictation needs an undo you can say out loud",
       "affinity": null,
-      "energy": 0.389,
+      "energy": 0.358,
       "claim": "New line, new paragraph, scratch that. If taking it back means reaching for the keyboard, you were never really dictating."
     },
     {
@@ -3899,7 +3898,7 @@
       "source": "github",
       "title": "A dictation without its conversation is half a record",
       "affinity": "a",
-      "energy": 0.389,
+      "energy": 0.358,
       "claim": "Dictations made in Herdr now show the project, agent and conversation they went to. The words alone don't tell you what you were talking about, or to whom."
     },
     {
@@ -3909,7 +3908,7 @@
       "source": "github",
       "title": "A new view pays its way in nav items cut",
       "affinity": null,
-      "energy": 0.389,
+      "energy": 0.358,
       "claim": "Rabbit gained a daily Brief and the nav came down to four views in the same change. The feed's folder chips folded into one dropdown too. Adding the right thing is a reason to remove others.",
       "refs": [
         "p-0821-5",
@@ -3923,7 +3922,7 @@
       "source": "github",
       "title": "A waiting agent comes to the desktop; I don't go check",
       "affinity": "a",
-      "energy": 0.592,
+      "energy": 0.545,
       "claim": "An agent that needs an answer should show up where I already am, take the reply there, and get out of the way. Nod puts that on the desktop for sessions here and on the Spark.",
       "refs": [
         "p-0902-2",
@@ -3937,7 +3936,7 @@
       "source": "github",
       "title": "A meeting's to-dos go to agents, not onto a list",
       "affinity": "a",
-      "energy": 0.508,
+      "energy": 0.467,
       "claim": "Meeting notes are only half the job. The to-dos that come out of a call can be handed straight to agents instead of waiting on a list for me.",
       "refs": [
         "p-1228-2"
@@ -3950,7 +3949,7 @@
       "source": "github",
       "title": "The small jobs borrow whatever model Say keeps warm",
       "affinity": null,
-      "energy": 0.423,
+      "energy": 0.389,
       "claim": "Jot's titles and Sweep's filenames now use the model Say already keeps loaded. The best model for a small job is the one that doesn't make Say wait for a reload."
     },
     {
@@ -3960,7 +3959,7 @@
       "source": "github",
       "title": "Arrive at full height, or sit this page view out",
       "affinity": null,
-      "energy": 0.423,
+      "energy": 0.389,
       "claim": "Nothing gets to land late and push the page down. The Spark's status is written into the HTML before it's sent, and a font that misses the first paint is skipped for that view.",
       "refs": [
         "p-0819-1"
@@ -3973,7 +3972,7 @@
       "source": "github",
       "title": "Checking my own stats is what takes me out of them",
       "affinity": null,
-      "energy": 0.339,
+      "energy": 0.312,
       "claim": "Only the owner opens the stats page, so opening it is the opt-out: that browser stops being counted. No IP list, no setting to remember."
     },
     {
@@ -3983,7 +3982,7 @@
       "source": "github",
       "title": "The cleanup model can cut my words, never add any",
       "affinity": null,
-      "energy": 0.552,
+      "energy": 0.508,
       "claim": "When a dictation comes out messy, the model on the Spark can fix punctuation and leave words out. It can't swap or add one, because Say rebuilds the answer from what I actually said. If it takes over a second and a half, the raw version gets pasted.",
       "refs": [
         "p-1228-1",
@@ -3997,7 +3996,7 @@
       "source": "github",
       "title": "Say can brief any agent, but not answer one that's waiting",
       "affinity": "a",
-      "energy": 0.552,
+      "energy": 0.508,
       "claim": "\"Tell the Jot agent to…\" shows who it's for and the exact words, then sends unless I press esc. If the name is ambiguous, it asks. It never speaks to an agent that's waiting on me, because that agent asked a question and a stray sentence could count as the answer.",
       "refs": [
         "p-1229-1",
@@ -4011,7 +4010,7 @@
       "source": "github",
       "title": "Dictation learns its names from my repos, not from me",
       "affinity": null,
-      "energy": 0.46,
+      "energy": 0.423,
       "claim": "The names it mishears are already written down in my projects' docs and commits, so Say reads them there. Sounding like a name isn't enough to replace a real word, though: the Spark compares the sentence both ways first.",
       "refs": [
         "p-1228-1",
@@ -4025,7 +4024,7 @@
       "source": "github",
       "title": "Visitors restyle the site; the model only picks settings",
       "affinity": null,
-      "energy": 0.46,
+      "energy": 0.423,
       "claim": "Anyone can type a look for my site and get it. The model never writes CSS. It chooses from a fixed set of settings, and the code corrects text contrast afterwards, so the worst request still leaves a page you can read.",
       "refs": [
         "p-1230-1",
@@ -4039,7 +4038,7 @@
       "source": "github",
       "title": "The Lab lost 800 words and none of its results",
       "affinity": null,
-      "energy": 0.368,
+      "energy": 0.339,
       "claim": "The Lab page now opens with its answer and a figure you can switch yourself. Each experiment is a verdict and one short line, with the full record folded underneath. 1,875 words showing became 1,051.",
       "refs": [
         "p-0826-5",
@@ -4053,7 +4052,7 @@
       "source": "github",
       "title": "Say learns names from my edits, never from my keys",
       "affinity": null,
-      "energy": 0.6,
+      "energy": 0.552,
       "claim": "When I fix a name after pasting, Say compares what it pasted with what I sent and learns the name. It keeps only names that sound like what it wrote, tells me what it learned, and never watches my typing. So it does learn from me now, not just my repos.",
       "refs": [
         "p-1230-3",
@@ -4067,7 +4066,7 @@
       "source": "github",
       "title": "The model matches the look; the screenshot sets the color",
       "affinity": null,
-      "energy": 0.6,
+      "energy": 0.552,
       "claim": "Paste a link and my site restyles itself after that one. The model matches a picture of the site, then the visitor's browser corrects its colors to ones really in the picture. Taste can be a guess. A color can be checked.",
       "refs": [
         "p-1230-4"
@@ -4080,7 +4079,7 @@
       "source": "github",
       "title": "Clean up while I'm talking and the length limit goes away",
       "affinity": null,
-      "energy": 0.5,
+      "energy": 0.46,
       "claim": "Say used to stop cleaning up past 65 words. Now it cleans a few sentences at a time as I speak, so only the last one or two are left when I let go. Anything not done in a second and a half is pasted as I said it.",
       "refs": [
         "p-1230-1",
@@ -4094,7 +4093,7 @@
       "source": "github",
       "title": "\"Leave this out\" is an answer, so Say never asks again",
       "affinity": null,
-      "energy": 0.45,
+      "energy": 0.414,
       "claim": "Checking recordings needs a way to say \"that was noise\" or \"that wasn't me\". Leave Out keeps the recording out of training for good and it never comes back for review. Without it, the bad ones would sit in the queue forever.",
       "refs": [
         "p-1228-1",
@@ -4108,11 +4107,81 @@
       "source": "github",
       "title": "Name the icon once and the rest can go without",
       "affinity": null,
-      "energy": 0.4,
+      "energy": 0.368,
       "claim": "Every Inquiry paragraph has a small icon that opens a diagram of its idea. Only the first one has the word \"Diagram\" beside it. One label teaches the icon; a label on all of them would be clutter.",
       "refs": [
         "p-0928-2"
       ]
+    },
+    {
+      "id": "p-0101-1",
+      "date": "2027-01-01",
+      "proposedOn": "2027-01-02",
+      "source": "github",
+      "title": "Answer a waiting agent out loud; don't go find its window",
+      "affinity": "a",
+      "energy": 0.7,
+      "claim": "Two days ago Sā could brief any agent but not answer one that was waiting. Now the question comes to me with a chime, I hold a key and talk, and the answer goes back to that agent. If the agent has moved on, the answer is refused.",
+      "refs": [
+        "p-1230-2",
+        "p-1229-1"
+      ]
+    },
+    {
+      "id": "p-0101-2",
+      "date": "2027-01-01",
+      "proposedOn": "2027-01-02",
+      "source": "github",
+      "title": "No Accept button unless the agent made a recommendation",
+      "affinity": "a",
+      "energy": 0.6,
+      "claim": "One click can agree with an agent, but only when it says \"recommend\". Otherwise it may be asking me to do something, or to choose for myself, and there is nothing to accept.",
+      "refs": [
+        "p-1002-2"
+      ]
+    },
+    {
+      "id": "p-0101-3",
+      "date": "2027-01-01",
+      "proposedOn": "2027-01-02",
+      "source": "github",
+      "title": "Claude gets a call's words when I ask, never its sound",
+      "affinity": null,
+      "energy": 0.6,
+      "claim": "Press \"What should I ask?\" during a call and the text so far goes to Claude, which suggests up to three questions, each with the words that prompted it. No press, nothing sent. The audio never goes."
+    },
+    {
+      "id": "p-0101-4",
+      "date": "2027-01-01",
+      "proposedOn": "2027-01-02",
+      "source": "github",
+      "title": "Sā's suggested questions stay out of the note I share",
+      "affinity": null,
+      "energy": 0.4,
+      "claim": "The questions Sā suggested during a call are kept on the meeting's page, with what was said and when. They stay out of the note itself, because notes get shared."
+    },
+    {
+      "id": "p-0101-5",
+      "date": "2027-01-01",
+      "proposedOn": "2027-01-02",
+      "source": "github",
+      "title": "Call an agent by its project; its topic is hours stale",
+      "affinity": "a",
+      "energy": 0.5,
+      "claim": "Claude names a conversation once, from the first message, so a question could arrive under a topic from hours ago. The project's name and the last thing I asked for say who is really asking.",
+      "refs": [
+        "p-0815-5"
+      ]
+    },
+    {
+      "id": "p-0101-6",
+      "date": "2027-01-01",
+      "proposedOn": "2027-01-02",
+      "source": "github",
+      "title": "A new subscriber is a debt: one real pet, paid tomorrow",
+      "affinity": null,
+      "energy": 0.6,
+      "claim": "Every new subscriber to Ziggy the Kitty's channel gets the cat one real pet the next day. The page shows how many he is owed tomorrow."
     }
   ],
   "history": [],
@@ -4122,7 +4191,7 @@
       "title": "The moment writing code stopped being the optimal path",
       "date": "2025-08",
       "stamp": "AUG 25",
-      "ageMonths": 16,
+      "ageMonths": 17,
       "note": "Realizing that writing code was no longer the most optimal way to build software. It started the change in my mental model of problem-solving and workflows."
     },
     {
@@ -4130,7 +4199,7 @@
       "title": "Launching Gijima Endurance",
       "date": "2025-12",
       "stamp": "DEC 25",
-      "ageMonths": 12,
+      "ageMonths": 13,
       "note": "A great product is no product at all unless it has a strong marketing foundation. That is what the launch taught me."
     }
   ],
@@ -4185,7 +4254,7 @@
     }
   },
   "lastRun": {
-    "at": "2026-12-31T23:51:34-07:00",
+    "at": "2027-01-02T07:22:08-07:00",
     "decay": {
       "cooled": 263,
       "expired": 0
